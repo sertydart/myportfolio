@@ -1,0 +1,216 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('be-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<title>BlackEagle — сайты и Telegram-боты для бизнеса</title>
+<meta name="description" content="BlackEagle: лендинги, Telegram-боты, инфографика и графика. Работаю напрямую, без посредников.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/styles.css?v=43">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="BlackEagle — на главную">
+    <span class="logo-mark" aria-hidden="true"></span>
+    <span>BlackEagle</span>
+  </a>
+  <nav class="nav__links" aria-label="Разделы">
+    <a href="#services">Услуги</a>
+    <a href="#works">Работы</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="nav__cta" href="#contacts">Обсудить проект</a>
+    <button class="nav__theme" id="themeBtn" type="button" aria-label="Тёмная тема" aria-pressed="false">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke-linecap="round"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.4 8.4 0 1 0 10.5 10.5Z" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="nav__burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#services">Услуги</a>
+  <a href="#works">Работы</a>
+  <a href="#about">Обо мне</a>
+  <a href="#contacts">Контакты</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO / 3D -->
+  <section class="hero" id="hero">
+    <div class="hero__sticky">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <h1 class="hero__title" aria-hidden="true">BlackEagle</h1>
+      <canvas id="laptopCanvas" class="hero__canvas" aria-label="3D-модель MacBook Pro"></canvas>
+
+      <div class="hero__copy">
+        <p class="hero__eyebrow">Портфолио · Daniil (BlackEagle)</p>
+        <p class="hero__lead">Сайты, Telegram-боты и графика<br>для бизнеса. С характером и задачей.</p>
+      </div>
+      <div class="hero__hint" aria-hidden="true">
+        <span>Скролл</span>
+        <i></i>
+      </div>
+
+      <div class="screen-expand" aria-hidden="true">
+        <div class="screen-ui">
+          <p class="screen-ui__eyebrow">BlackEagle</p>
+          <p class="screen-ui__title">Сайты, которые<br>приводят к заявке</p>
+          <p class="screen-ui__text">Лендинги, Telegram-боты, инфографика. Дизайн, код и запуск — от одного человека.</p>
+          <span class="screen-ui__btn">Смотреть услуги</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <header class="section__head reveal services__head">
+        <div class="services__copy">
+          <p class="section__eyebrow">01 — Услуги</p>
+          <h2 class="section__title">Четыре способа<br>привести клиента к заявке</h2>
+          <p class="section__sub"><span class="hide-sm">Наведите на карточку — она выйдет со стены. </span>Нажмите, чтобы посмотреть детали.</p>
+        </div>
+        <canvas id="eagleCanvas" class="eagle3d" aria-hidden="true"></canvas>
+      </header>
+
+      <div class="wall" id="wall">
+        <article class="svc" data-service="bots" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="svc__art svc__art--light" aria-hidden="true"><img src="assets/work/service-bots.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="svc__meta"><span class="svc__num">01</span><span class="svc__more">Подробнее →</span></div>
+          <h3 class="svc__title">Telegram-боты</h3>
+          <p class="svc__text">Приём заявок, каталоги, оплата, рассылки — 24/7 без менеджера.</p>
+        </article>
+
+        <article class="svc" data-service="infographics" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="svc__art" aria-hidden="true"><img src="assets/work/service-infographics.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="svc__meta"><span class="svc__num">02</span><span class="svc__more">Подробнее →</span></div>
+          <h3 class="svc__title">Инфографика</h3>
+          <p class="svc__text">Сложные данные, которые читаются с первого взгляда.</p>
+        </article>
+
+        <article class="svc" data-service="landing" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="svc__art svc__art--light" aria-hidden="true"><img src="assets/work/service-landing.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="svc__meta"><span class="svc__num">03</span><span class="svc__more">Подробнее →</span></div>
+          <h3 class="svc__title">Лендинг-сайты</h3>
+          <p class="svc__text">Продающая структура, дизайн, анимации, адаптив.</p>
+        </article>
+
+        <article class="svc" data-service="posters" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="svc__art" aria-hidden="true"><img src="assets/work/service-posters.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="svc__meta"><span class="svc__num">04</span><span class="svc__more">Подробнее →</span></div>
+          <h3 class="svc__title">Постеры и графика</h3>
+          <p class="svc__text">Афиши, обложки и серии плакатов с характером.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section works" id="works">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="section__eyebrow">02 — Работы</p>
+        <h2 class="section__title">Кейсы</h2>
+        <p class="section__sub">Нажмите на карточку — покажу задачу, решение и результат.</p>
+      </header>
+
+      <div class="works__grid">
+        <article class="case reveal" data-case="union" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="case__thumb case__thumb--wide"><img src="assets/work/case-union.jpg" alt="Union Drive — главный экран сайта" loading="lazy" decoding="async"></div>
+          <div class="case__meta"><h3>Union Drive</h3><span>Лендинг · 2025</span></div>
+        </article>
+        <article class="case reveal" data-case="komlevo" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="case__thumb case__thumb--wide"><img src="assets/work/case-komlevo.jpg" alt="Эко-вилладж Комлево — главный экран сайта" loading="lazy" decoding="async"></div>
+          <div class="case__meta"><h3>Эко-вилладж «Комлево»</h3><span>Лендинг · 2025</span></div>
+        </article>
+        <article class="case reveal" data-case="iphones" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="case__thumb"><img src="assets/work/case-iphones.jpg" alt="Инфографика об эволюции iPhone" loading="lazy" decoding="async"></div>
+          <div class="case__meta"><h3>Evolution of iPhones</h3><span>Инфографика · 2025</span></div>
+        </article>
+        <article class="case reveal" data-case="figma" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="case__thumb"><img src="assets/work/case-figma.jpg" alt="Инфографика об истории Figma" loading="lazy" decoding="async"></div>
+          <div class="case__meta"><h3>Development of Figma</h3><span>Инфографика · 2025</span></div>
+        </article>
+        <article class="case reveal" data-case="archday" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="case__thumb"><img src="assets/work/case-archday.jpg" alt="Серия постеров Architecture Day" loading="lazy" decoding="async"></div>
+          <div class="case__meta"><h3>Architecture Day</h3><span>Постеры · 2025</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__emblem reveal" aria-hidden="true">
+        <span class="logo-mark" aria-hidden="true"></span>
+      </div>
+      <div class="about__body reveal">
+        <p class="section__eyebrow">03 — Обо мне</p>
+        <h2 class="section__title">Daniil<br>(BlackEagle)</h2>
+        <p class="about__text">Делаю сайты и Telegram-ботов для бизнеса. Люблю, когда сайт не похож на шаблон: у него есть характер, движение и понятная задача — привести клиента к заявке. Работаю напрямую, без посредников.</p>
+        <ul class="about__facts">
+          <li><b>5+</b><span>лет в дизайне и разработке</span></li>
+          <li><b>40+</b><span>проектов: сайты, боты, графика</span></li>
+          <li><b>1:1</b><span>общение без менеджеров</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="section contacts" id="contacts">
+    <div class="wrap contacts__inner reveal">
+      <p class="section__eyebrow">04 — Контакты</p>
+      <h2 class="section__title">Расскажите<br>о задаче</h2>
+      <p class="section__sub">Отвечу в течение дня. Обычно начинаем с бесплатного прототипа — чтобы вы увидели, как это будет выглядеть.</p>
+      <div class="contacts__actions">
+        <a class="btn btn--dark" href="mailto:seveneurooo@gmail.com">seveneurooo@gmail.com</a>
+        <a class="btn" href="https://t.me/seveneurooo" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn" href="https://vk.com/blackeagle" target="_blank" rel="noopener">ВКонтакте</a>
+      </div>
+    </div>
+    <footer class="footer">
+      <span>© <span id="year"></span> BlackEagle</span>
+      <span>Сделано с характером</span>
+    </footer>
+  </section>
+
+</main>
+
+<!-- MODAL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__sheet" role="document">
+    <button class="modal__close" aria-label="Закрыть" data-close>✕</button>
+    <p class="modal__eyebrow" id="modalEyebrow"></p>
+    <h2 class="modal__title" id="modalTitle"></h2>
+    <div class="modal__body" id="modalBody"></div>
+    <div class="modal__actions">
+      <a class="btn btn--dark" href="#contacts" data-close data-go>Обсудить проект</a>
+      <button class="btn" data-close>Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="js/app.js?v=43" type="module"></script>
+</body>
+</html>
